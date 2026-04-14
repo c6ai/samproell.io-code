@@ -1,7 +1,7 @@
 biosppy==1.0.0
 click==8.0.4
 heartpy==1.2.7
-joblib==1.1.0
+joblib==1.2.0
 matplotlib==3.5.1
 neurokit2==0.2.2
 numpy==1.22.2
